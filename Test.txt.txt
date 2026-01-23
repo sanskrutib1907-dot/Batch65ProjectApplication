@@ -1,1 +1,4 @@
-hdhsloacyds
+Java is a programming language.
+Java is strong language.  
+
+HTML is Hyper Text Markup Language.												
